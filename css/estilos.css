@@ -1,0 +1,110 @@
+*{ 
+    padding: 10px;
+}
+
+.main{
+    max-width: 1000px;  /*Ancho de plantilla*/
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+.header{  
+    position: relative;
+    height: 230px;
+    left: -13px;
+    width: 983px;   /*Debido a que su tamaño aumenta el de info con l sombras evitamos el width 100% para encajar correctamente*/
+/*    margin-right: 8px;    
+    margin-left: -11px; */
+}
+.circle{
+    padding: 0px; /* Quitamos padding y margin debido a que se hacia un espacio entre img y borde */
+    margin: 0px;
+    height: 250px;
+    width: 250px;
+    border-radius: 100%; /* Le damos forma a la imagen de un circulo perfecto*/
+    border: 8px solid #0A2463; /* Agregamos border*/
+    position: relative;
+    top: -140px;
+    left: 60px;
+    z-index: 2;
+}
+
+
+.topcolor{
+    background-color: #0753a3;
+    width: 100%; /* Le aplicmos 100% para que siempre permanezca adaptandose al % de la visualizacion*/
+    height: 100%;
+    border-radius: 20px 20px 0px 0px; /*Aplicamos borde Top-left y top ritgh*/
+}
+
+.info{
+    height: 500px; /*Tamaño altura de tarjeta*/
+    margin-left: -1px;
+    z-index: 1; /* Para que se primario/*
+    position: relative;
+    margin-top: 0px; /* Se agregp debido a que en la parte de arriba se veia sombra era porque habia un espacio. Aunque no especificaba sombra arriba igual se mostraba era por el margen que habia entre los 2 divs*/
+    padding-top: 120px;
+    padding-left: 60px;
+    border-radius: 0px 0px 20px 20px; /*Aplicamos borde a bottom left y bottom rigth */
+    box-shadow:           /*Le aplicamos sombra al contenedor */
+    -8px 0 12px -8px rgba(0,0,0,0.15),  /* Izquierda */
+    8px 0 12px -8px rgba(0,0,0,0.15),   /* Derecha */
+    0 8px 12px -4px rgba(0,0,0,0.2);     /* Abajo (ajustado para no subir) */
+}
+
+
+.boton{
+
+    position: relative;
+    color: #ffffff;
+    background-color: #0753a3;
+    top: -50px;
+    left: 17px;
+}
+/*Cuando se pase el click en el boton 
+Este crecera un 1.15 de su tamaño*/
+.boton:hover {
+    transform: scale(1.15); /*Este crecera un 1.15 de su tamaño*/
+}
+
+
+
+/*------------Propiedades de textos-----------------*/
+
+.nombre{
+    position: relative;
+    left: -14px;
+    font-size: 50px;
+    top: -20px;
+    font-style: normal;
+    color: #313131;
+}
+
+.locacion{
+    position: relative;
+    top: -40px;
+    left: 4px;
+    color: #313131;
+    font-size: 30px;
+    margin-left: 7px;
+    
+}
+.conocimientos{
+    position: relative;
+    left: 4px;
+    top: -69px;
+    font-size: 25px;
+    margin-left: 7px;   
+    font-weight: bold;
+}
+
+.resumen{
+    left: 4px;
+    position: relative;
+    top: -80px;
+    left: 10px;
+    font-size: 29px;
+    color: #313131;
+}
